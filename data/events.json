@@ -212,10 +212,10 @@
       "teamsFromAdvanced": ["FlyQuest", "NIP", "Liquid", "EF", "PV", "Imperial", "LVG", "100T"],
       "result": {
         "1-0": [],
-        "0-1": ["FlyQuest", "PV"],
-        "1-1": ["Nemiga", "NIP", "MongolZ", "Liquid", "100T", "MIBR", "NAVI"],
+        "0-1": [],
+        "1-1": ["Nemiga", "NIP", "MongolZ", "Liquid", "100T", "MIBR", "NAVI", "FlyQuest"],
         "2-0": ["G2", "1W", "FUT", "Astralis"],
-        "0-2": ["LVG", "EF", "Imperial"],
+        "0-2": ["LVG", "EF", "Imperial", "PV"],
         "2-1": [],
         "1-2": [],
         "2-2": [],
@@ -240,7 +240,8 @@
         ["1W", "MongolZ"],
         ["FUT", "100T"],
         ["MIBR", "Imperial"],
-        ["Astralis", "NAVI"]
+        ["Astralis", "NAVI"],
+        ["FlyQuest", "PV"]
       ]
     },
     "stage-3": {

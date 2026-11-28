@@ -106,6 +106,11 @@
         "3-0": ["PV", "HEROIC"],
         "3-X": ["FaZe", "Liquid", "100T", "9z", "NIP", "LVG"],
         "0-3": ["CW", "FlyQuest"]
+      },
+      "stage-2": {
+        "3-0": ["FUT", "MongolZ"],
+        "3-X": ["LVG", "NAVI", "NIP", "PV", "Liquid", "1W"],
+        "0-3": ["Astralis", "FlyQuest"]
       }
     },
     {
@@ -127,6 +132,11 @@
         "3-0": ["PV", "Liquid"],
         "3-X": ["DENDELE", "FaZe", "100T", "HEROIC", "NIP", "9z"],
         "0-3": ["CW", "Imperial"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "FUT"],
+        "3-X": ["MongolZ", "PV", "NIP", "G2", "1W", "Liquid"],
+        "0-3": ["100T", "Imperial"]
       }
     },
     {
@@ -135,6 +145,11 @@
         "3-0": ["HEROIC", "100T"],
         "3-X": ["FaZe", "Liquid", "PV", "EF", "NIP", "BCG"],
         "0-3": ["CW", "Wildcard"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "FUT"],
+        "3-X": ["MongolZ", "1W", "LVG", "100T", "Nemiga", "Liquid"],
+        "0-3": ["MIBR", "Imperial"]
       }
     },
     {
@@ -164,6 +179,11 @@
         "3-0": ["PV", "100T"],
         "3-X": ["FaZe", "Liquid", "M80", "HEROIC", "NIP", "LVG"],
         "0-3": ["CW", "FlyQuest"]
+      },
+      "stage-2": {
+        "3-0": ["PV", "FUT"],
+        "3-X": ["MongolZ", "NAVI", "LVG", "100T", "Nemiga", "Liquid"],
+        "0-3": ["Astralis", "Imperial"]
       }
     },
     {
@@ -245,6 +265,11 @@
         "3-0": ["HEROIC", "100T"],
         "3-X": ["FaZe", "Liquid", "PV", "M80", "NIP", "BCG"],
         "0-3": ["CW", "Wildcard"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "MongolZ"],
+        "3-X": ["FUT", "PV", "NIP", "G2", "Nemiga", "Liquid"],
+        "0-3": ["Astralis", "1W"]
       }
     },
     {
@@ -305,6 +330,11 @@
         "3-0": ["PV", "9z"],
         "3-X": ["FaZe", "Liquid", "100T", "HEROIC", "NIP", "M80"],
         "0-3": ["CW", "Wildcard"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "MongolZ"],
+        "3-X": ["FUT", "PV", "NIP", "FlyQuest", "Nemiga", "Liquid"],
+        "0-3": ["Astralis", "100T"]
       }
     },
     {
@@ -313,6 +343,11 @@
         "3-0": ["PV", "HEROIC"],
         "3-X": ["Liquid", "FaZe", "100T", "EF", "NIP", "M80"],
         "0-3": ["CW", "Imperial"]
+      },
+      "stage-2": {
+        "3-0": ["Nemiga", "FUT"],
+        "3-X": ["MongolZ", "NAVI", "NIP", "G2", "EF", "Liquid"],
+        "0-3": ["Astralis", "LVG"]
       }
     },
     {
@@ -334,6 +369,11 @@
         "3-0": ["PV", "HEROIC"],
         "3-X": ["9z", "Liquid", "100T", "EF", "NIP", "BCG"],
         "0-3": ["CW", "Imperial"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "MongolZ"],
+        "3-X": ["1W", "FUT", "NIP", "G2", "Nemiga", "Liquid"],
+        "0-3": ["FlyQuest", "PV"]
       }
     },
     {
@@ -368,6 +408,11 @@
         "3-0": ["PV", "9z"],
         "3-X": ["M80", "FlyQuest", "100T", "DENDELE", "Wildcard", "Imperial"],
         "0-3": ["CW", "LVG"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "FUT"],
+        "3-X": ["MongolZ", "PV", "NIP", "G2", "Nemiga", "1W"],
+        "0-3": ["FlyQuest", "LVG"]
       }
     },
     {
@@ -376,6 +421,11 @@
         "3-0": ["PV", "HEROIC"],
         "3-X": ["FaZe", "Liquid", "100T", "EF", "NIP", "BCG"],
         "0-3": ["CW", "LVG"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "FUT"],
+        "3-X": ["MongolZ", "PV", "NIP", "G2", "Nemiga", "Liquid"],
+        "0-3": ["LVG", "Imperial"]
       }
     },
     {
@@ -423,6 +473,11 @@
         "3-0": ["PV", "NIP"],
         "3-X": ["FaZe", "Liquid", "100T", "HEROIC", "9z", "BCG"],
         "0-3": ["CW", "Imperial"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "MongolZ"],
+        "3-X": ["1W", "PV", "NIP", "G2", "Nemiga", "FUT"],
+        "0-3": ["Astralis", "LVG"]
       }
     },
     {
@@ -431,6 +486,11 @@
         "3-0": ["100T", "HEROIC"],
         "3-X": ["Liquid", "FaZe", "BCG", "PV", "NIP", "9z"],
         "0-3": ["CW", "LVG"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "NIP"],
+        "3-X": ["MIBR", "PV", "EF", "FlyQuest", "Nemiga", "Liquid"],
+        "0-3": ["LVG", "G2"]
       }
     },
     {
@@ -484,6 +544,11 @@
         "3-0": ["9z", "BCG"],
         "3-X": ["FaZe", "Liquid", "100T", "HEROIC", "NIP", "PV"],
         "0-3": ["CW", "Wildcard"]
+      },
+      "stage-2": {
+        "3-0": ["G2", "FUT"],
+        "3-X": ["Nemiga", "NIP", "PV", "MongolZ", "1W", "NAVI"],
+        "0-3": ["Imperial", "LVG"]
       }
     },
     {
@@ -492,6 +557,11 @@
         "3-0": ["PV", "HEROIC"],
         "3-X": ["Liquid", "FaZe", "100T", "BCG", "NIP", "EF"],
         "0-3": ["CW", "LVG"]
+      },
+      "stage-2": {
+        "3-0": ["MongolZ", "NIP"],
+        "3-X": ["1W", "PV", "FUT", "NAVI", "EF", "Liquid"],
+        "0-3": ["Astralis", "LVG"]
       }
     },
     {
@@ -500,6 +570,11 @@
         "3-0": ["PV", "NIP"],
         "3-X": ["FaZe", "Liquid", "100T", "HEROIC", "9z", "EF"],
         "0-3": ["LVG", "Imperial"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "Nemiga"],
+        "3-X": ["MongolZ", "PV", "NIP", "FUT", "MIBR", "Liquid"],
+        "0-3": ["Astralis", "FlyQuest"]
       }
     },
     {

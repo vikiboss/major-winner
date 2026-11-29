@@ -7,6 +7,11 @@
         "3-0": ["NIP", "FlyQuest"],
         "3-X": ["EF", "PV", "Liquid", "LVG", "Imperial", "100T"],
         "0-3": ["BCG", "DENDELE"]
+      },
+      "stage-2": {
+        "3-0": ["G2", "FUT"],
+        "3-X": [],
+        "0-3": ["Imperial", "LVＧ"]
       }
     },
     {

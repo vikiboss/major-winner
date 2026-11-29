@@ -214,17 +214,17 @@
         "1-0": [],
         "0-1": [],
         "1-1": [],
-        "2-0": ["G2", "1W", "FUT", "Astralis"],
-        "0-2": ["Imperial", "PV"],
-        "2-1": ["Nemiga", "NIP", "MongolZ", "NAVI"],
-        "1-2": ["100T", "MIBR", "FlyQuest", "Liquid", "EF"],
+        "2-0": [],
+        "0-2": [],
+        "2-1": ["Nemiga", "NIP", "MongolZ", "NAVI", "1W", "Astralis"],
+        "1-2": ["100T", "MIBR", "FlyQuest", "Liquid", "EF", "PV"],
         "2-2": [],
-        "3-0": [],
+        "3-0": ["FUT", "G2"],
         "3-1": [],
         "3-2": [],
         "2-3": [],
         "1-3": [],
-        "0-3": ["LVG"]
+        "0-3": ["LVG", "Imperial"]
       },
       "matches": [
         ["FUT", "FlyQuest"],
@@ -247,7 +247,10 @@
         ["NIP", "MIBR"],
         ["MongolZ", "FlyQuest"],
         ["NAVI", "Liquid"],
-        ["EF", "LVG"]
+        ["EF", "LVG"],
+        ["G2", "1W"],
+        ["PV", "Imperial"],
+        ["FUT", "Astralis"]
       ]
     },
     "stage-3": {

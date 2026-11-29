@@ -242,7 +242,11 @@
         ["FUT", "100T"],
         ["MIBR", "Imperial"],
         ["Astralis", "NAVI"],
-        ["FlyQuest", "PV"]
+        ["FlyQuest", "PV"],
+        ["Nemiga", "100T"],
+        ["NIP", "MIBR"],
+        ["MongolZ", "FlyQuest"],
+        ["NAVI", "Liquid"]
       ]
     },
     "stage-3": {

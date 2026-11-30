@@ -1384,6 +1384,19 @@
       }
     },
     {
+      "id": "logic",
+      "stage-1": {
+        "3-0": ["PV", "Liquid"],
+        "3-X": ["FaZe", "HEROIC", "M80", "BCG", "NIP", "9z"],
+        "0-3": ["CW", "LVG"]
+      },
+      "stage-2": {
+        "3-0": ["NAVI", "FUT"],
+        "3-X": ["Nemiga", "MongolZ", "NIP", "G2", "PV", "Liquid"],
+        "0-3": ["LVG", "100T"]
+      }
+    },
+    {
       "id": "crazy-jester",
       "stage-1": {
         "3-0": ["PV", "NIP"],

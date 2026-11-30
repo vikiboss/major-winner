@@ -216,11 +216,11 @@
         "1-1": [],
         "2-0": [],
         "0-2": [],
-        "2-1": ["NIP", "NAVI"],
+        "2-1": [],
         "1-2": [],
-        "2-2": ["MIBR", "Nemiga", "FlyQuest", "MongolZ", "100T"],
+        "2-2": ["MIBR", "Nemiga", "FlyQuest", "MongolZ", "100T", "NAVI"],
         "3-0": ["FUT", "G2"],
-        "3-1": ["1W", "Astralis"],
+        "3-1": ["1W", "Astralis", "NIP"],
         "3-2": [],
         "2-3": [],
         "1-3": ["Liquid", "EF", "PV"],
@@ -255,7 +255,8 @@
         ["1W", "Nemiga"],
         ["FlyQuest", "EF"],
         ["Astralis", "MongolZ"],
-        ["100T", "PV"]
+        ["100T", "PV"],
+        ["NIP", "NAVI"]
       ]
     },
     "stage-3": {

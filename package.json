@@ -18,7 +18,7 @@
   "keywords": [],
   "author": "Viki <hi@viki.moe> (https://github.com/vikiboss)",
   "license": "MIT",
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.25.1",
   "dependencies": {
     "@next/third-parties": "^16.4.6",
     "@vercel/analytics": "^2.0.1",

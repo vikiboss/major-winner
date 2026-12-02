@@ -25,6 +25,11 @@
         "3-0": ["NAVI", "LVG"],
         "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "Liquid"],
         "0-3": ["Astralis", "Imperial"]
+      },
+      "stage-3": {
+        "3-0": ["MOUZ", "Vitality"],
+        "3-X": ["Falcons", "FUT", "FURIA", "Aurora", "Spirit", "G2"],
+        "0-3": ["NIP", "Nemiga"]
       }
     },
     {
@@ -38,6 +43,11 @@
         "3-0": ["NAVI", "FUT"],
         "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1W"],
         "0-3": ["Astralis", "FlyQuest"]
+      },
+      "stage-3": {
+        "3-0": ["FURIA", "Vitality"],
+        "3-X": ["Falcons", "FUT", "BB", "MOUZ", "Spirit", "NAVI"],
+        "0-3": ["Astralis", "NIP"]
       }
     },
     {
@@ -51,6 +61,11 @@
         "3-0": ["NAVI", "FUT"],
         "3-X": ["1W", "G2", "Nemiga", "PV", "NIP", "Liquid"],
         "0-3": ["Astralis", "MongolZ"]
+      },
+      "stage-3": {
+        "3-0": ["MOUZ", "Vitality"],
+        "3-X": ["Falcons", "FURIA", "BB", "NAVI", "Spirit", "NIP"],
+        "0-3": ["Astralis", "Legacy"]
       }
     },
     {
@@ -77,6 +92,11 @@
         "3-0": ["NAVI", "FUT"],
         "3-X": ["MongolZ", "G2", "Nemiga", "PV", "1W", "Liquid"],
         "0-3": ["Astralis", "Imperial"]
+      },
+      "stage-3": {
+        "3-0": ["FURIA", "MOUZ"],
+        "3-X": ["Falcons", "FUT", "BB", "NAVI", "Spirit", "Vitality"],
+        "0-3": ["Nemiga", "Legacy"]
       }
     },
     {
@@ -90,6 +110,11 @@
         "3-0": ["NAVI", "FUT"],
         "3-X": ["MongolZ", "G2", "Nemiga", "1W", "NIP", "Liquid"],
         "0-3": ["LVG", "FlyQuest"]
+      },
+      "stage-3": {
+        "3-0": ["BB", "NAVI"],
+        "3-X": ["Falcons", "FUT", "FURIA", "MOUZ", "Spirit", "Vitality"],
+        "0-3": ["Astralis", "Legacy"]
       }
     },
     {
@@ -103,6 +128,11 @@
         "3-0": ["MongolZ", "FUT"],
         "3-X": ["NAVI", "G2", "Nemiga", "PV", "NIP", "100T"],
         "0-3": ["Imperial", "FlyQuest"]
+      },
+      "stage-3": {
+        "3-0": ["MOUZ", "Vitality"],
+        "3-X": ["FURIA", "Aurora", "BB", "G2", "Spirit", "NIP"],
+        "0-3": ["Astralis", "100T"]
       }
     },
     {
@@ -116,6 +146,11 @@
         "3-0": ["FUT", "MongolZ"],
         "3-X": ["LVG", "NAVI", "NIP", "PV", "Liquid", "1W"],
         "0-3": ["Astralis", "FlyQuest"]
+      },
+      "stage-3": {
+        "3-0": ["Spirit", "Vitality"],
+        "3-X": ["Falcons", "FUT", "BB", "MOUZ", "FURIA", "NAVI"],
+        "0-3": ["Nemiga", "Legacy"]
       }
     },
     {

@@ -267,10 +267,10 @@
       "teams": ["MOUZ", "Aurora", "BB", "FURIA", "Vitality", "Spirit", "Falcons", "Legacy"],
       "teamsFromAdvanced": ["FUT", "1W", "Nemiga", "NIP", "G2", "Astralis", "100T", "NAVI"],
       "result": {
-        "1-0": ["Falcons", "Nemiga", "Spirit", "FUT", "G2", "1W", "FURIA"],
+        "1-0": ["Falcons", "FUT", "G2", "1W", "FURIA"],
         "0-1": ["100T", "BB", "MOUZ", "Astralis", "Vitality", "Aurora", "NIP"],
-        "1-1": [],
-        "2-0": [],
+        "1-1": ["Nemiga"],
+        "2-0": ["Spirit"],
         "0-2": [],
         "2-1": [],
         "1-2": [],
@@ -289,7 +289,8 @@
         ["Spirit", "Astralis"],
         ["G2", "Vitality"],
         ["1W", "Aurora"],
-        ["FURIA", "NIP"]
+        ["FURIA", "NIP"],
+        ["Spirit", "Nemiga"]
       ]
     },
     "playoffs": {

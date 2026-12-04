@@ -269,11 +269,11 @@
       "result": {
         "1-0": [],
         "0-1": [],
-        "1-1": ["Nemiga", "MOUZ", "G2", "Legacy", "Falcons", "Vitality", "NAVI", "NIP"],
+        "1-1": ["Falcons", "Vitality", "NAVI", "NIP"],
         "2-0": ["Spirit", "FUT", "1W", "FURIA"],
         "0-2": ["100T", "BB", "Astralis", "Aurora"],
-        "2-1": [],
-        "1-2": [],
+        "2-1": ["MOUZ", "G2"],
+        "1-2": ["Nemiga", "Legacy"],
         "2-2": [],
         "3-0": [],
         "3-1": [],
@@ -298,7 +298,9 @@
         ["1W", "Falcons"],
         ["Vitality", "Astralis"],
         ["FURIA", "NAVI"],
-        ["NIP", "Aurora"]
+        ["NIP", "Aurora"],
+        ["MOUZ", "Nemiga"],
+        ["G2", "Legacy"]
       ]
     },
     "playoffs": {

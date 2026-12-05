@@ -46,7 +46,7 @@
         "stage": "stage-2"
       },
       {
-        "id": "1W",
+        "id": "1win",
         "stage": "stage-2"
       },
       {
@@ -208,7 +208,7 @@
     },
     "stage-2": {
       "name": "第二阶段",
-      "teams": ["FUT", "Nemiga", "G2", "1W", "NAVI", "Astralis", "MongolZ", "MIBR"],
+      "teams": ["FUT", "Nemiga", "G2", "1win", "NAVI", "Astralis", "MongolZ", "MIBR"],
       "teamsFromAdvanced": ["FlyQuest", "NIP", "Liquid", "EF", "PV", "Imperial", "LVG", "100T"],
       "result": {
         "1-0": [],
@@ -220,7 +220,7 @@
         "1-2": [],
         "2-2": [],
         "3-0": ["FUT", "G2"],
-        "3-1": ["1W", "Astralis", "NIP"],
+        "3-1": ["1win", "Astralis", "NIP"],
         "3-2": ["Nemiga", "100T", "NAVI"],
         "2-3": ["MIBR", "FlyQuest", "MongolZ"],
         "1-3": ["Liquid", "EF", "PV"],
@@ -232,13 +232,13 @@
         ["Astralis", "Imperial"],
         ["NIP", "Nemiga"],
         ["G2", "Liquid"],
-        ["1W", "EF"],
+        ["1win", "EF"],
         ["NAVI", "PV"],
         ["100T", "MIBR"],
         ["Nemiga", "LVG"],
         ["G2", "NIP"],
         ["Liquid", "EF"],
-        ["1W", "MongolZ"],
+        ["1win", "MongolZ"],
         ["FUT", "100T"],
         ["MIBR", "Imperial"],
         ["Astralis", "NAVI"],
@@ -248,11 +248,11 @@
         ["MongolZ", "FlyQuest"],
         ["NAVI", "Liquid"],
         ["EF", "LVG"],
-        ["G2", "1W"],
+        ["G2", "1win"],
         ["PV", "Imperial"],
         ["FUT", "Astralis"],
         ["MIBR", "Liquid"],
-        ["1W", "Nemiga"],
+        ["1win", "Nemiga"],
         ["FlyQuest", "EF"],
         ["Astralis", "MongolZ"],
         ["100T", "PV"],
@@ -265,21 +265,21 @@
     "stage-3": {
       "name": "第三阶段",
       "teams": ["MOUZ", "Aurora", "BB", "FURIA", "Vitality", "Spirit", "Falcons", "Legacy"],
-      "teamsFromAdvanced": ["FUT", "1W", "Nemiga", "NIP", "G2", "Astralis", "100T", "NAVI"],
+      "teamsFromAdvanced": ["FUT", "1win", "Nemiga", "NIP", "G2", "Astralis", "100T", "NAVI"],
       "result": {
         "1-0": [],
         "0-1": [],
         "1-1": [],
         "2-0": [],
         "0-2": [],
-        "2-1": ["MOUZ", "G2", "Vitality", "NIP", "Spirit", "1W"],
-        "1-2": ["Nemiga", "Legacy", "NAVI", "Falcons", "BB", "Aurora"],
-        "2-2": [],
+        "2-1": ["G2", "Spirit"],
+        "1-2": ["Falcons", "Aurora"],
+        "2-2": ["Legacy", "NIP", "MOUZ", "NAVI"],
         "3-0": ["FUT", "FURIA"],
-        "3-1": [],
+        "3-1": ["Vitality", "1win"],
         "3-2": [],
         "2-3": [],
-        "1-3": [],
+        "1-3": ["Nemiga", "BB"],
         "0-3": ["Astralis", "100T"]
       },
       "matches": [
@@ -289,13 +289,13 @@
         ["Spirit", "Astralis"],
         ["NAVI", "Legacy"],
         ["G2", "Vitality"],
-        ["1W", "Aurora"],
+        ["1win", "Aurora"],
         ["FURIA", "NIP"],
         ["Spirit", "Nemiga"],
         ["MOUZ", "100T"],
         ["FUT", "G2"],
         ["Legacy", "BB"],
-        ["1W", "Falcons"],
+        ["1win", "Falcons"],
         ["Vitality", "Astralis"],
         ["FURIA", "NAVI"],
         ["NIP", "Aurora"],
@@ -306,7 +306,11 @@
         ["BB", "Astralis"],
         ["FUT", "Spirit"],
         ["Aurora", "100T"],
-        ["FURIA", "1W"]
+        ["FURIA", "1win"],
+        ["Legacy", "Nemiga"],
+        ["Vitality", "NIP"],
+        ["1win", "MOUZ"],
+        ["NAVI", "BB"]
       ]
     },
     "playoffs": {

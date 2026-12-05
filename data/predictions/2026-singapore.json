@@ -10,12 +10,12 @@
       },
       "stage-2": {
         "3-0": ["G2", "FUT"],
-        "3-X": ["1W", "Astralis", "NIP", "Nemiga", "100T", "NAVI"],
+        "3-X": ["1win", "Astralis", "NIP", "Nemiga", "100T", "NAVI"],
         "0-3": ["Imperial", "LVG"]
       },
       "stage-3": {
         "3-0": ["FUT", "FURIA"],
-        "3-X": [],
+        "3-X": ["Vitality", "1win"],
         "0-3": ["Astralis", "100T"]
       }
     },
@@ -46,7 +46,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1W"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1win"],
         "0-3": ["Astralis", "FlyQuest"]
       },
       "stage-3": {
@@ -64,7 +64,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["1W", "G2", "Nemiga", "PV", "NIP", "Liquid"],
+        "3-X": ["1win", "G2", "Nemiga", "PV", "NIP", "Liquid"],
         "0-3": ["Astralis", "MongolZ"]
       },
       "stage-3": {
@@ -81,7 +81,7 @@
         "0-3": ["CW", "DENDELE"]
       },
       "stage-2": {
-        "3-0": ["MongolZ", "1W"],
+        "3-0": ["MongolZ", "1win"],
         "3-X": ["FUT", "NAVI", "Nemiga", "PV", "NIP", "Liquid"],
         "0-3": ["Imperial", "FlyQuest"]
       }
@@ -95,7 +95,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "1W", "Liquid"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "1win", "Liquid"],
         "0-3": ["Astralis", "Imperial"]
       },
       "stage-3": {
@@ -113,7 +113,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "NIP", "Liquid"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "NIP", "Liquid"],
         "0-3": ["LVG", "FlyQuest"]
       },
       "stage-3": {
@@ -149,7 +149,7 @@
       },
       "stage-2": {
         "3-0": ["FUT", "MongolZ"],
-        "3-X": ["LVG", "NAVI", "NIP", "PV", "Liquid", "1W"],
+        "3-X": ["LVG", "NAVI", "NIP", "PV", "Liquid", "1win"],
         "0-3": ["Astralis", "FlyQuest"]
       },
       "stage-3": {
@@ -167,7 +167,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "100T"],
-        "3-X": ["1W", "G2", "FUT", "PV", "EF", "Liquid"],
+        "3-X": ["1win", "G2", "FUT", "PV", "EF", "Liquid"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -180,7 +180,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "PV", "NIP", "G2", "1W", "Liquid"],
+        "3-X": ["MongolZ", "PV", "NIP", "G2", "1win", "Liquid"],
         "0-3": ["100T", "Imperial"]
       }
     },
@@ -193,7 +193,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "1W", "LVG", "100T", "Nemiga", "Liquid"],
+        "3-X": ["MongolZ", "1win", "LVG", "100T", "Nemiga", "Liquid"],
         "0-3": ["MIBR", "Imperial"]
       }
     },
@@ -240,7 +240,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1W"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1win"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -265,7 +265,7 @@
         "0-3": ["CW", "Imperial"]
       },
       "stage-2": {
-        "3-0": ["1W", "Liquid"],
+        "3-0": ["1win", "Liquid"],
         "3-X": ["MongolZ", "G2", "FUT", "PV", "NAVI", "MIBR"],
         "0-3": ["Astralis", "Nemiga"]
       }
@@ -280,7 +280,7 @@
       "stage-2": {
         "3-0": ["NAVI", "Nemiga"],
         "3-X": ["MongolZ", "G2", "FUT", "PV", "NIP", "Liquid"],
-        "0-3": ["Astralis", "1W"]
+        "0-3": ["Astralis", "1win"]
       }
     },
     {
@@ -314,7 +314,7 @@
       "stage-2": {
         "3-0": ["NAVI", "MongolZ"],
         "3-X": ["FUT", "PV", "NIP", "G2", "Nemiga", "Liquid"],
-        "0-3": ["Astralis", "1W"]
+        "0-3": ["Astralis", "1win"]
       }
     },
     {
@@ -326,7 +326,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "1W", "MIBR", "NIP", "Astralis"],
+        "3-X": ["MongolZ", "G2", "1win", "MIBR", "NIP", "Astralis"],
         "0-3": ["EF", "PV"]
       }
     },
@@ -352,7 +352,7 @@
       },
       "stage-2": {
         "3-0": ["Nemiga", "LVG"],
-        "3-X": ["MongolZ", "G2", "1W", "FUT", "NAVI", "MIBR"],
+        "3-X": ["MongolZ", "G2", "1win", "FUT", "NAVI", "MIBR"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -365,7 +365,7 @@
       },
       "stage-2": {
         "3-0": ["MongolZ", "FUT"],
-        "3-X": ["1W", "G2", "Nemiga", "NAVI", "Astralis", "Liquid"],
+        "3-X": ["1win", "G2", "Nemiga", "NAVI", "Astralis", "Liquid"],
         "0-3": ["LVG", "100T"]
       }
     },
@@ -417,7 +417,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "MongolZ"],
-        "3-X": ["1W", "FUT", "NIP", "G2", "Nemiga", "Liquid"],
+        "3-X": ["1win", "FUT", "NIP", "G2", "Nemiga", "Liquid"],
         "0-3": ["FlyQuest", "PV"]
       }
     },
@@ -456,7 +456,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "PV", "NIP", "G2", "Nemiga", "1W"],
+        "3-X": ["MongolZ", "PV", "NIP", "G2", "Nemiga", "1win"],
         "0-3": ["FlyQuest", "LVG"]
       }
     },
@@ -508,7 +508,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "1W", "PV", "NIP", "MIBR"],
+        "3-X": ["MongolZ", "G2", "1win", "PV", "NIP", "MIBR"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -521,7 +521,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "MongolZ"],
-        "3-X": ["1W", "PV", "NIP", "G2", "Nemiga", "FUT"],
+        "3-X": ["1win", "PV", "NIP", "G2", "Nemiga", "FUT"],
         "0-3": ["Astralis", "LVG"]
       }
     },
@@ -571,7 +571,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "MongolZ"],
-        "3-X": ["1W", "G2", "Nemiga", "PV", "NIP", "FUT"],
+        "3-X": ["1win", "G2", "Nemiga", "PV", "NIP", "FUT"],
         "0-3": ["Imperial", "LVG"]
       }
     },
@@ -592,7 +592,7 @@
       },
       "stage-2": {
         "3-0": ["G2", "FUT"],
-        "3-X": ["Nemiga", "NIP", "PV", "MongolZ", "1W", "NAVI"],
+        "3-X": ["Nemiga", "NIP", "PV", "MongolZ", "1win", "NAVI"],
         "0-3": ["Imperial", "LVG"]
       }
     },
@@ -605,7 +605,7 @@
       },
       "stage-2": {
         "3-0": ["MongolZ", "NIP"],
-        "3-X": ["1W", "PV", "FUT", "NAVI", "EF", "Liquid"],
+        "3-X": ["1win", "PV", "FUT", "NAVI", "EF", "Liquid"],
         "0-3": ["Astralis", "LVG"]
       }
     },
@@ -644,7 +644,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "PV", "NIP", "1W", "Nemiga", "Liquid"],
+        "3-X": ["MongolZ", "PV", "NIP", "1win", "Nemiga", "Liquid"],
         "0-3": ["LVG", "Imperial"]
       }
     },
@@ -670,7 +670,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "G2"],
-        "3-X": ["1W", "FUT", "Nemiga", "MIBR", "NIP", "Liquid"],
+        "3-X": ["1win", "FUT", "Nemiga", "MIBR", "NIP", "Liquid"],
         "0-3": ["LVG", "100T"]
       }
     },
@@ -691,7 +691,7 @@
       },
       "stage-2": {
         "3-0": ["MongolZ", "FUT"],
-        "3-X": ["1W", "NAVI", "NIP", "G2", "MIBR", "EF"],
+        "3-X": ["1win", "NAVI", "NIP", "G2", "MIBR", "EF"],
         "0-3": ["LVG", "Imperial"]
       }
     },
@@ -712,7 +712,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "Nemiga"],
-        "3-X": ["MongolZ", "1W", "FUT", "PV", "NIP", "100T"],
+        "3-X": ["MongolZ", "1win", "FUT", "PV", "NIP", "100T"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -725,7 +725,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "NIP", "MIBR"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "NIP", "MIBR"],
         "0-3": ["Imperial", "EF"]
       }
     },
@@ -751,7 +751,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1W"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "NIP", "1win"],
         "0-3": ["Astralis", "LVG"]
       }
     },
@@ -785,7 +785,7 @@
       },
       "stage-2": {
         "3-0": ["Nemiga", "FUT"],
-        "3-X": ["MongolZ", "G2", "1W", "PV", "NIP", "NAVI"],
+        "3-X": ["MongolZ", "G2", "1win", "PV", "NIP", "NAVI"],
         "0-3": ["Astralis", "100T"]
       }
     },
@@ -811,7 +811,7 @@
       },
       "stage-2": {
         "3-0": ["Nemiga", "NIP"],
-        "3-X": ["MongolZ", "1W", "FUT", "NAVI", "MIBR", "Liquid"],
+        "3-X": ["MongolZ", "1win", "FUT", "NAVI", "MIBR", "Liquid"],
         "0-3": ["LVG", "G2"]
       }
     },
@@ -849,7 +849,7 @@
         "0-3": ["DENDELE", "M80"]
       },
       "stage-2": {
-        "3-0": ["1W", "FlyQuest"],
+        "3-0": ["1win", "FlyQuest"],
         "3-X": ["MongolZ", "G2", "FUT", "PV", "NAVI", "Liquid"],
         "0-3": ["Astralis", "EF"]
       }
@@ -902,7 +902,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "1W", "NIP", "G2", "MIBR", "Liquid"],
+        "3-X": ["MongolZ", "1win", "NIP", "G2", "MIBR", "Liquid"],
         "0-3": ["FlyQuest", "Imperial"]
       }
     },
@@ -915,7 +915,7 @@
       },
       "stage-2": {
         "3-0": ["MongolZ", "FUT"],
-        "3-X": ["1W", "PV", "NIP", "NAVI", "Nemiga", "Liquid"],
+        "3-X": ["1win", "PV", "NIP", "NAVI", "Nemiga", "Liquid"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -941,7 +941,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "NIP", "LVG"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "NIP", "LVG"],
         "0-3": ["Astralis", "EF"]
       }
     },
@@ -954,7 +954,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "1W", "100T"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "PV", "1win", "100T"],
         "0-3": ["Astralis", "MIBR"]
       }
     },
@@ -988,7 +988,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "1W", "Nemiga", "PV", "NIP", "Liquid"],
+        "3-X": ["MongolZ", "1win", "Nemiga", "PV", "NIP", "Liquid"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -1001,7 +1001,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "Nemiga"],
-        "3-X": ["MongolZ", "G2", "1W", "PV", "NIP", "FUT"],
+        "3-X": ["MongolZ", "G2", "1win", "PV", "NIP", "FUT"],
         "0-3": ["Astralis", "LVG"]
       }
     },
@@ -1014,7 +1014,7 @@
       },
       "stage-2": {
         "3-0": ["LVG", "100T"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "NIP", "Liquid"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "NIP", "Liquid"],
         "0-3": ["Astralis", "Imperial"]
       }
     },
@@ -1027,7 +1027,7 @@
       },
       "stage-2": {
         "3-0": ["NIP", "Astralis"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "FUT", "NAVI"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "FUT", "NAVI"],
         "0-3": ["Imperial", "FlyQuest"]
       }
     },
@@ -1040,7 +1040,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "G2"],
-        "3-X": ["MongolZ", "PV", "NIP", "1W", "Nemiga", "FUT"],
+        "3-X": ["MongolZ", "PV", "NIP", "1win", "Nemiga", "FUT"],
         "0-3": ["LVG", "Imperial"]
       }
     },
@@ -1053,7 +1053,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "1W", "MIBR", "NIP", "Liquid"],
+        "3-X": ["MongolZ", "G2", "1win", "MIBR", "NIP", "Liquid"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -1142,7 +1142,7 @@
       },
       "stage-2": {
         "3-0": ["Nemiga", "G2"],
-        "3-X": ["MongolZ", "1W", "FUT", "PV", "NIP", "NAVI"],
+        "3-X": ["MongolZ", "1win", "FUT", "PV", "NIP", "NAVI"],
         "0-3": ["Astralis", "Imperial"]
       }
     },
@@ -1163,7 +1163,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "100T", "Liquid"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "100T", "Liquid"],
         "0-3": ["Imperial", "FlyQuest"]
       }
     },
@@ -1176,7 +1176,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "NIP", "Liquid"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "NIP", "Liquid"],
         "0-3": ["Astralis", "100T"]
       }
     },
@@ -1202,7 +1202,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "Liquid"],
-        "3-X": ["MongolZ", "1W", "Nemiga", "PV", "NIP", "FUT"],
+        "3-X": ["MongolZ", "1win", "Nemiga", "PV", "NIP", "FUT"],
         "0-3": ["Imperial", "G2"]
       }
     },
@@ -1215,7 +1215,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "G2", "Nemiga", "1W", "LVG", "Astralis"],
+        "3-X": ["MongolZ", "G2", "Nemiga", "1win", "LVG", "Astralis"],
         "0-3": ["Imperial", "EF"]
       }
     },
@@ -1241,7 +1241,7 @@
       },
       "stage-2": {
         "3-0": ["Nemiga", "FUT"],
-        "3-X": ["MongolZ", "G2", "1W", "PV", "NAVI", "LVG"],
+        "3-X": ["MongolZ", "G2", "1win", "PV", "NAVI", "LVG"],
         "0-3": ["Imperial", "MIBR"]
       }
     },
@@ -1309,7 +1309,7 @@
       "id": "jametime",
       "stage-2": {
         "3-0": ["Nemiga", "FUT"],
-        "3-X": ["MongolZ", "G2", "1W", "PV", "NAVI", "MIBR"],
+        "3-X": ["MongolZ", "G2", "1win", "PV", "NAVI", "MIBR"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -1317,7 +1317,7 @@
       "id": "lazy",
       "stage-2": {
         "3-0": ["G2", "PV"],
-        "3-X": ["MongolZ", "1W", "FUT", "NAVI", "MIBR", "100T"],
+        "3-X": ["MongolZ", "1win", "FUT", "NAVI", "MIBR", "100T"],
         "0-3": ["NIP", "FlyQuest"]
       }
     },
@@ -1330,7 +1330,7 @@
       },
       "stage-2": {
         "3-0": ["G2", "FUT"],
-        "3-X": ["MongolZ", "1W", "Nemiga", "PV", "NAVI", "LVG"],
+        "3-X": ["MongolZ", "1win", "Nemiga", "PV", "NAVI", "LVG"],
         "0-3": ["Astralis", "FlyQuest"]
       }
     },
@@ -1343,7 +1343,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "MIBR"],
-        "3-X": ["MongolZ", "1W", "Nemiga", "FUT", "LVG", "FlyQuest"],
+        "3-X": ["MongolZ", "1win", "Nemiga", "FUT", "LVG", "FlyQuest"],
         "0-3": ["Astralis", "G2"]
       }
     },
@@ -1351,7 +1351,7 @@
       "id": "zizi",
       "stage-2": {
         "3-0": ["NAVI", "Nemiga"],
-        "3-X": ["MongolZ", "1W", "FUT", "PV", "EF", "Liquid"],
+        "3-X": ["MongolZ", "1win", "FUT", "PV", "EF", "Liquid"],
         "0-3": ["Astralis", "MIBR"]
       }
     },
@@ -1380,12 +1380,12 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "MongolZ"],
-        "3-X": ["G2", "FUT", "Nemiga", "PV", "LVG", "1W"],
+        "3-X": ["G2", "FUT", "Nemiga", "PV", "LVG", "1win"],
         "0-3": ["EF", "Imperial"]
       },
       "stage-3": {
         "3-0": ["MOUZ", "Spirit"],
-        "3-X": ["Vitality", "FURIA", "Falcons", "FUT", "1W", "Nemiga"],
+        "3-X": ["Vitality", "FURIA", "Falcons", "FUT", "1win", "Nemiga"],
         "0-3": ["Astralis", "Legacy"]
       }
     },
@@ -1398,7 +1398,7 @@
       },
       "stage-2": {
         "3-0": ["G2", "FUT"],
-        "3-X": ["MongolZ", "1W", "Nemiga", "NAVI", "MIBR", "EF"],
+        "3-X": ["MongolZ", "1win", "Nemiga", "NAVI", "MIBR", "EF"],
         "0-3": ["Imperial", "FlyQuest"]
       }
     },
@@ -1410,7 +1410,7 @@
         "0-3": ["CW", "Imperial"]
       },
       "stage-2": {
-        "3-0": ["1W", "FUT"],
+        "3-0": ["1win", "FUT"],
         "3-X": ["MongolZ", "G2", "Nemiga", "NAVI", "NIP", "Liquid"],
         "0-3": ["Astralis", "FlyQuest"]
       }
@@ -1424,7 +1424,7 @@
       },
       "stage-2": {
         "3-0": ["MongolZ", "Nemiga"],
-        "3-X": ["1W", "FUT", "NIP", "G2", "NAVI", "FlyQuest"],
+        "3-X": ["1win", "FUT", "NIP", "G2", "NAVI", "FlyQuest"],
         "0-3": ["Astralis", "EF"]
       }
     },
@@ -1455,7 +1455,7 @@
       },
       "stage-2": {
         "3-0": ["NAVI", "FUT"],
-        "3-X": ["MongolZ", "PV", "Liquid", "1W", "G2", "Nemiga"],
+        "3-X": ["MongolZ", "PV", "Liquid", "1win", "G2", "Nemiga"],
         "0-3": ["EF", "Astralis"]
       },
       "stage-3": {
@@ -1478,7 +1478,7 @@
       },
       "stage-3": {
         "3-0": ["MOUZ", "Vitality"],
-        "3-X": ["Spirit", "Falcons", "FURIA", "1W", "BB", "FUT"],
+        "3-X": ["Spirit", "Falcons", "FURIA", "1win", "BB", "FUT"],
         "0-3": ["Astralis", "100T"]
       }
     },
@@ -1504,7 +1504,7 @@
       "id": "kzk",
       "stage-2": {
         "3-0": ["MongolZ", "NAVI"],
-        "3-X": ["G2", "NIP", "1W", "Liquid", "PV", "FUT"],
+        "3-X": ["G2", "NIP", "1win", "Liquid", "PV", "FUT"],
         "0-3": ["Astralis", "FlyQuest"]
       },
       "stage-1": {

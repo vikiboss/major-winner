@@ -1439,6 +1439,11 @@
         "3-0": ["NAVI", "FUT"],
         "3-X": ["Nemiga", "MongolZ", "NIP", "G2", "PV", "Liquid"],
         "0-3": ["LVG", "100T"]
+      },
+      "stage-3": {
+        "3-0": ["Spirit", "FURIA"],
+        "3-X": ["Falcons", "Vitality", "MOUZ", "G2", "FUT", "Aurora"],
+        "0-3": ["100T", "Legacy"]
       }
     },
     {
